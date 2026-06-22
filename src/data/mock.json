@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "nombre": "Juan",
+    "apellido": "Pérez",
+    "email": "juan.perez@example.com",
+    "telefono": "+54 223 4000001",
+    "edad": 28,
+    "ciudad": "Mar del Plata",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "María",
+    "apellido": "Gómez",
+    "email": "maria.gomez@example.com",
+    "telefono": "+54 223 4000002",
+    "edad": 34,
+    "ciudad": "Buenos Aires",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Carlos",
+    "apellido": "Rodríguez",
+    "email": "carlos.rodriguez@example.com",
+    "telefono": "+54 223 4000003",
+    "edad": 41,
+    "ciudad": "Córdoba",
+    "activo": false
+  },
+  {
+    "id": 4,
+    "nombre": "Ana",
+    "apellido": "Fernández",
+    "email": "ana.fernandez@example.com",
+    "telefono": "+54 223 4000004",
+    "edad": 25,
+    "ciudad": "Rosario",
+    "activo": true
+  },
+  {
+    "id": 5,
+    "nombre": "Lucas",
+    "apellido": "Martínez",
+    "email": "lucas.martinez@example.com",
+    "telefono": "+54 223 4000005",
+    "edad": 30,
+    "ciudad": "Mendoza",
+    "activo": true
+  },
+  {
+    "id": 6,
+    "nombre": "Sofía",
+    "apellido": "López",
+    "email": "sofia.lopez@example.com",
+    "telefono": "+54 223 4000006",
+    "edad": 27,
+    "ciudad": "La Plata",
+    "activo": false
+  },
+  {
+    "id": 7,
+    "nombre": "Diego",
+    "apellido": "Sánchez",
+    "email": "diego.sanchez@example.com",
+    "telefono": "+54 223 4000007",
+    "edad": 38,
+    "ciudad": "Salta",
+    "activo": true
+  },
+  {
+    "id": 8,
+    "nombre": "Valentina",
+    "apellido": "Torres",
+    "email": "valentina.torres@example.com",
+    "telefono": "+54 223 4000008",
+    "edad": 22,
+    "ciudad": "Neuquén",
+    "activo": true
+  },
+  {
+    "id": 9,
+    "nombre": "Martín",
+    "apellido": "Ruiz",
+    "email": "martin.ruiz@example.com",
+    "telefono": "+54 223 4000009",
+    "edad": 45,
+    "ciudad": "Tucumán",
+    "activo": false
+  },
+  {
+    "id": 10,
+    "nombre": "Camila",
+    "apellido": "Díaz",
+    "email": "camila.diaz@example.com",
+    "telefono": "+54 223 4000010",
+    "edad": 31,
+    "ciudad": "Santa Fe",
+    "activo": true
+  },
+  {
+    "id": 11,
+    "nombre": "Federico",
+    "apellido": "Castro",
+    "email": "federico.castro@example.com",
+    "telefono": "+54 223 4000011",
+    "edad": 29,
+    "ciudad": "Bahía Blanca",
+    "activo": true
+  },
+  {
+    "id": 12,
+    "nombre": "Julieta",
+    "apellido": "Morales",
+    "email": "julieta.morales@example.com",
+    "telefono": "+54 223 4000012",
+    "edad": 36,
+    "ciudad": "San Juan",
+    "activo": false
+  },
+  {
+    "id": 13,
+    "nombre": "Nicolás",
+    "apellido": "Ortiz",
+    "email": "nicolas.ortiz@example.com",
+    "telefono": "+54 223 4000013",
+    "edad": 33,
+    "ciudad": "Resistencia",
+    "activo": true
+  },
+  {
+    "id": 14,
+    "nombre": "Florencia",
+    "apellido": "Romero",
+    "email": "florencia.romero@example.com",
+    "telefono": "+54 223 4000014",
+    "edad": 24,
+    "ciudad": "Posadas",
+    "activo": true
+  },
+  {
+    "id": 15,
+    "nombre": "Gabriel",
+    "apellido": "Herrera",
+    "email": "gabriel.herrera@example.com",
+    "telefono": "+54 223 4000015",
+    "edad": 40,
+    "ciudad": "Comodoro Rivadavia",
+    "activo": false
+  },
+  {
+    "id": 16,
+    "nombre": "Micaela",
+    "apellido": "Vega",
+    "email": "micaela.vega@example.com",
+    "telefono": "+54 223 4000016",
+    "edad": 26,
+    "ciudad": "Paraná",
+    "activo": true
+  },
+  {
+    "id": 17,
+    "nombre": "Tomás",
+    "apellido": "Silva",
+    "email": "tomas.silva@example.com",
+    "telefono": "+54 223 4000017",
+    "edad": 37,
+    "ciudad": "San Luis",
+    "activo": true
+  },
+  {
+    "id": 18,
+    "nombre": "Agustina",
+    "apellido": "Ramos",
+    "email": "agustina.ramos@example.com",
+    "telefono": "+54 223 4000018",
+    "edad": 21,
+    "ciudad": "Jujuy",
+    "activo": true
+  },
+  {
+    "id": 19,
+    "nombre": "Javier",
+    "apellido": "Navarro",
+    "email": "javier.navarro@example.com",
+    "telefono": "+54 223 4000019",
+    "edad": 43,
+    "ciudad": "Río Gallegos",
+    "activo": false
+  },
+  {
+    "id": 20,
+    "nombre": "Lucía",
+    "apellido": "Acosta",
+    "email": "lucia.acosta@example.com",
+    "telefono": "+54 223 4000020",
+    "edad": 32,
+    "ciudad": "Ushuaia",
+    "activo": true
+  }
+]

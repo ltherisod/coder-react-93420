@@ -1,4 +1,5 @@
 import './App.css'
+import Users from './pages/Users'
 
 import Counter from './components/Counter'
 
@@ -14,13 +15,14 @@ function App() {
 
   return (
     <>
-      <div>Hola mundo</div>
+      <Users />
+      {/* <div>Hola mundo</div>
       <div>Curso de React</div>
 
       <div id={`element-${2 + 5}`}></div>
 
       {
-        valor === "Hola mundo" 
+        valor === "Hola mundo"
           ? <h1>Es igual</h1> 
           : <h1>No es igual</h1>
       }
@@ -32,7 +34,7 @@ function App() {
       <br />
       <Counter minValue={2} maxValue={6} />
       <br />
-      <Counter maxValue={4} />
+      <Counter maxValue={4} /> */}
     </>
   )
 }
