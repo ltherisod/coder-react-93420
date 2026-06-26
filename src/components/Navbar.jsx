@@ -6,17 +6,18 @@ import CartWidget from "./CartWidget"
 //IMPORTO LA IMG DE SRC
 import logo from "../assets/logo-shop.png"
 
-const Navbar = (props) => {
+import { NavLink } from "react-router-dom"
+const Navbar = () => {
 //logica
     return(
         <nav className='nav-container'>
-            <a href="" className="anchor-nav">
+            <NavLink to="/" className="anchor-nav">
                 <img alt='logo' src={logo} className="logo"/>
-            </a>
-            <a href="" className="anchor-nav">Nuevos</a>
-            <a href="" className="anchor-nav">Ofertas</a>
-            <a href="" className="anchor-nav">Mas Vendidos</a>
-            <CartWidget compra={15} cart={props.cart}/>
+            </NavLink>
+            <NavLink to="/category/nuevos" className="anchor-nav">Nuevos</NavLink>
+            <NavLink to="/category/ofertas" className="anchor-nav">Ofertas</NavLink>
+            <NavLink to="/category/mas vendidos" className="anchor-nav">Mas Vendidos</NavLink>
+            <CartWidget compra={15} />
         </nav>
     )
 

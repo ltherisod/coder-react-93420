@@ -8,7 +8,7 @@ const CartWidget = (props)=> {
             <TiShoppingCart color='white' fontSize={'1.5rem'}/>
             {/* <span style={{color:"red"}}>{5}</span> */}
             {/* <Badge bg="danger">{props.compra}</Badge> */}
-            <Badge bg="danger">{props.cart}</Badge>
+            <Badge bg="danger">{props.compra}</Badge>
         </div>
     )
 }

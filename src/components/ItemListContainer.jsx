@@ -1,22 +1,33 @@
 import { useState, useEffect } from "react"
 import { getProducts } from "../mock/data"
 import ItemList from "./ItemList"
+import { useParams } from "react-router-dom"
 
 const ItemListContainer = ({saludo})=> {
     const [data, setData]= useState([])
     // const {saludo}= props
     // console.log(props)
+const {type}= useParams()
+// console.log(type)
 
     useEffect(()=> {
         getProducts()
-        .then((res)=>setData(res))
-    },[])
- console.log(data)
+        .then((res)=>{
+            if(type){
+                //filtrar
+                setData(res.filter((prod)=> prod.category === type))
+            }else{
+                //no filtro
+                setData(res)
+            }
+        })
+        //atento al cambio de type
+    },[type])
+
+//  console.log(data)
     return(
         <div>
             <h1>{saludo}</h1>
-            {/* {data.map((prod)=> <h1 key={prod.id}>{prod.name}</h1>)} */}
-            {/* {data.map((prod)=> <Item key={prod.id} prod={prod}/>)} */}
             <ItemList data={data}/>
         </div>
     )

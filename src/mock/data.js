@@ -46,3 +46,11 @@ export const getProducts = ()=> {
     })
 }
 
+export const getOneProduct = (id)=> {
+    return new Promise((resolve)=> {
+        let item = productos.find((prod)=> prod.id === id)
+        setTimeout(()=>{
+            resolve(item)
+        },3000)
+    })
+}
