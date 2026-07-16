@@ -1,15 +1,12 @@
-import { TiShoppingCart } from "react-icons/ti";
-import Badge from 'react-bootstrap/Badge';
+import React from 'react'
 
-const CartWidget = (props)=> {
-    return(
-        <div>
-            {/* <span>🛒</span> */}
-            <TiShoppingCart color='white' fontSize={'1.5rem'}/>
-            {/* <span style={{color:"red"}}>{5}</span> */}
-            {/* <Badge bg="danger">{props.compra}</Badge> */}
-            <Badge bg="danger">{props.compra}</Badge>
-        </div>
-    )
+const CartWidget = () => {
+  return (
+    <div className='cart-widget'>
+        <img src='https://cdn-icons-png.flaticon.com/512/263/263142.png' alt='carrito' className='cart-icon'/>
+        <span>5</span>
+    </div>
+  )
 }
+
 export default CartWidget

@@ -1,26 +1,29 @@
-//import del css
-import "../assets/css/Navbar.css"
-//import el componente
+//ARRIBA DE LA DECLARACION DEL COMPONENTE HACEMOS LOS IMPORTS
+//IMPORT CSS
+import "../styles/Navbar.css"
+//IMAGEN EN SRC
+import logoShop from "../assets/logo-shop.png"
 import CartWidget from "./CartWidget"
-
-//IMPORTO LA IMG DE SRC
-import logo from "../assets/logo-shop.png"
-
 import { NavLink } from "react-router-dom"
-const Navbar = () => {
-//logica
+
+//DECLARACION DEL COMPONENTE:
+const Navbar = ()=> {
+   console.log('nAVBAR')
     return(
-        <nav className='nav-container'>
-            <NavLink to="/" className="anchor-nav">
-                <img alt='logo' src={logo} className="logo"/>
+        <nav className="nav-container">
+            {/* <a className='anchor-nav' href="">Coder Shop</a> */}
+            {/* IMAGEN DENTRO DE PUBLIC */}
+            {/* <img src='../favicon.svg' alt='logo'/> */}
+            {/* IMAGEN DENTRO DE SRC */}
+            <NavLink to='/'>
+             <img src={logoShop} alt='logo' className="logo"/>
             </NavLink>
-            <NavLink to="/category/nuevos" className="anchor-nav">Nuevos</NavLink>
-            <NavLink to="/category/ofertas" className="anchor-nav">Ofertas</NavLink>
-            <NavLink to="/category/mas vendidos" className="anchor-nav">Mas Vendidos</NavLink>
-            <CartWidget compra={15} />
+            <NavLink className='anchor-nav' to="/category/nuevos">Nuevos</NavLink>
+            <NavLink className='anchor-nav' to="/category/ofertas">Ofertas</NavLink>
+            <NavLink className='anchor-nav' to="/category/mas vendidos">Mas vendidos</NavLink>
+            <CartWidget/>
         </nav>
     )
-
 }
 
 export default Navbar

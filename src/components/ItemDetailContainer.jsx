@@ -2,21 +2,25 @@ import React, { useEffect, useState } from 'react'
 import { getOneProduct } from '../mock/data'
 import ItemDetail from './ItemDetail'
 import { useParams } from 'react-router-dom'
+import LoadingComponent from './LoadingComponent'
 
 const ItemDetailContainer = () => {
-    const [detail, setDetail]= useState({})
+    const [detail, setDetail]=useState({})
+    const [loader, setLoader]=useState(true)
     // const param = useParams()
-    // console.log(param.id, 'params')
+    // console.log(param, 'param')
     const {id}= useParams()
-    useEffect(()=>{
+
+    useEffect(()=> {
         getOneProduct(id)
         .then((res)=> setDetail(res))
-    },[])
+        .finally(()=> setLoader(false))
+    },[id])
 
   return (
-    <div>
-        <ItemDetail detail={detail}/>
-    </div>
+    <>
+       {loader ? <LoadingComponent text='Cargando detalle...'/> :  <ItemDetail detail={detail}/>}
+    </>
   )
 }
 

@@ -4,12 +4,14 @@ import {Link} from 'react-router-dom'
 const Error = () => {
   return (
     <div style={{
-        display:'flex',
-        flexDirection:'column',
-        alignItems:'center'
-    }}>
+        textAlign: 'center',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: '10px'
+      }}>
         <img src='https://i.postimg.cc/G3grHRxq/grumpy-cat-404-bandana.jpg' alt='error'/>
-        <Link className='btn btn-danger' to='/'>Volver a la home</Link>
+        <Link className='btn btn-dark' to='/'>Volver a Home</Link>
     </div>
   )
 }
