@@ -1,8 +1,8 @@
 //ARRIBA DE LA DECLARACION DEL COMPONENTE HACEMOS LOS IMPORTS
 //IMPORT CSS
-import "../styles/Navbar.css"
+
 //IMAGEN EN SRC
-import logoShop from "../assets/logo-shop.png"
+
 import CartWidget from "./CartWidget"
 import { NavLink } from "react-router-dom"
 

@@ -1,6 +1,6 @@
 const productos = [
     {
-        id:'01',
+        id:'01',//NO PONGO EL ID
         name:'Random 1',
         description: 'lorem sarasa',
         stock:15,
